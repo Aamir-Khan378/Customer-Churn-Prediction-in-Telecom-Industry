@@ -28,6 +28,7 @@ The project uses the IBM Telco Customer Churn dataset.
 
 - Python
 - Pandas
+- Matplotlib
 - Scikit-learn
 - Imbalanced-learn
 - Jupyter Notebook
@@ -57,24 +58,71 @@ The project uses the IBM Telco Customer Churn dataset.
 
 ## Model Evaluation
 
-The classification model is evaluated using the following metrics.
+The Random Forest classifier was evaluated on 1,409 test customers.
 
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
+| Evaluation Metric | Result |
+|-------------------|--------|
+| Accuracy | 76.37% |
+| Churn Precision | 55.04% |
+| Churn Recall | 59.89% |
+| Churn F1-Score | 0.574 |
+
+### Confusion Matrix
+
+| Actual / Predicted | Non-Churn | Churn |
+|--------------------|-----------|-------|
+| Non-Churn | 852 | 183 |
+| Churn | 150 | 224 |
+
+## Key Findings
+
+- Approximately 26.5% of customers in the dataset churned.
+- Monthly charges, tenure and total charges were the three most important features according to the Random Forest model.
+- SMOTENC balanced the training dataset while preserving the original test distribution.
+- The model correctly identified 224 out of 374 actual churn customers.
+
+## Data Visualizations
+
+The notebook includes the following visualizations:
+
+- Customer Churn Distribution
+- Confusion Matrix Heatmap
+- Top 10 Feature Importance Analysis
 
 ## Project Implementation
 
 [View Jupyter Notebook](Customer_Churn_Prediction_using_ML.ipynb)
 
+## Installation and Execution
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Aamir-Khan378/Customer-Churn-Prediction-in-Telecom-Industry.git
+```
+
+### Navigate to the project directory
+
+```bash
+cd Customer-Churn-Prediction-in-Telecom-Industry
+```
+
+### Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Run the project
+
+Open the Jupyter Notebook in VS Code, select the Python environment containing the installed dependencies and execute all cells sequentially.
+
 ## Future Improvements
 
-- Hyperparameter tuning
-- Comparison of classification algorithms
-- Feature importance analysis
-- Interactive deployment using Streamlit
+- Optimize model performance through hyperparameter tuning.
+- Compare additional classification algorithms.
+- Improve recall for churn customers.
+- Develop an interactive prediction dashboard using Streamlit.
 
 ## Author
 
