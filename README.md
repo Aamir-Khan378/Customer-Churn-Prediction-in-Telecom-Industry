@@ -1,5 +1,7 @@
 # Customer Churn Prediction in the Telecom Industry
+## Live Demo
 
+[Launch Customer Churn Prediction App](https://aamir-telecom-churn.streamlit.app/)
 ## Project Overview
 
 This project uses machine learning to predict whether a telecom customer is likely to discontinue their services. The objective is to identify customers at risk of churn and support data-driven customer retention strategies.
