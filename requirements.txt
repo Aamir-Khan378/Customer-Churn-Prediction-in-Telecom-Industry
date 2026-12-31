@@ -1,5 +1,9 @@
-pandas
-scikit-learn
-imbalanced-learn
-matplotlib
-ipykernel
+streamlit==1.69.0
+pandas==2.3.3
+numpy==2.3.4
+scikit-learn==1.10.0
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+joblib==1.6.0
+scipy==1.18.1
+ipykernel==6.29.5
